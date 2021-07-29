@@ -83,7 +83,7 @@
 
   7. 여러개의 commit이 있을 경우 squash한다.
 
-     - git rebase -i HEAD~2 (2개일 경우)
+     - git rebase -i HEAD~2 (2개일 경우) 참고(https://meetup.toast.com/posts/39)
 
   8. 이후 git push origin [feaure branch name] 을 입력한다.
 
