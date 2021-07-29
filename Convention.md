@@ -81,6 +81,10 @@
 
      - [충돌 발생 시 대처 요령](./git_pull_--rebase_upstream_충돌시)
 
+  6-1. 여러개의 commit이 있을 경우 squash한다.
+
+     - git rebase -i HEAD~2 (2개일 경우)
+
   7. 이후 git push origin [feaure branch name] 을 입력한다.
 
   8. github web으로 이동한 후 , PR의 타겟을 확인(local feature branch에서 타겟 branch가 develop가 맞는지 확인 )
