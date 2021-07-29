@@ -81,19 +81,19 @@
 
      - [충돌 발생 시 대처 요령](./git_pull_--rebase_upstream_충돌시)
 
-  6-1. 여러개의 commit이 있을 경우 squash한다.
+  7. 여러개의 commit이 있을 경우 squash한다.
 
      - git rebase -i HEAD~2 (2개일 경우)
 
-  7. 이후 git push origin [feaure branch name] 을 입력한다.
+  8. 이후 git push origin [feaure branch name] 을 입력한다.
 
-  8. github web으로 이동한 후 , PR의 타겟을 확인(local feature branch에서 타겟 branch가 develop가 맞는지 확인 )
+  9. github web으로 이동한 후 , PR의 타겟을 확인(local feature branch에서 타겟 branch가 develop가 맞는지 확인 )
 
-  9. 이후 상세한 설명을 마크다운 형식으로 작성한다.
+  10. 이후 상세한 설명을 마크다운 형식으로 작성한다.
 
      - 이슈에 대한 상세 설명을 작성할 시, **(#이슈번호)**를 설명에 적어준다.
 
-  10. PR을 마무리하기 전,
+  11. PR을 마무리하기 전,
 
       - ![image](https://user-images.githubusercontent.com/70404643/125057557-53eae380-e0e4-11eb-8c1e-2292d16174cd.png)
       - 위의 내용들을 확인하여 PR을 신청한다.
